@@ -97,7 +97,7 @@ Install:
 pip install python-decouple
 ```
 
-`.env` file:
+`.env` file: (inside the project folder)
 
 ```
 DB_NAME=myproject_db
